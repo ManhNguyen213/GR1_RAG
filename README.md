@@ -1,4 +1,4 @@
-# RAG Paradigm Evaluation Framework (Hệ Thống Đánh Giá Các Phương Pháp RAG)
+# Hệ Thống Đánh Giá Các Phương Pháp RAG
 
 Hệ thống này cung cấp một framework chuẩn hóa để đánh giá và so sánh hiệu năng của ba mô hình Retrieval-Augmented Generation (RAG) khác nhau:
 1. **Naive RAG**: Tìm kiếm vector truyền thống dựa trên dense embedding.
