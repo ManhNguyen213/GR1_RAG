@@ -1,0 +1,10 @@
+chromadb
+lightrag-hku
+graphrag
+sentence-transformers
+requests
+rouge-score
+numpy
+pandas
+pyyaml
+networkx

@@ -1,0 +1,1133 @@
+{
+  "summary": {
+    "total_questions": 60,
+    "supported": 32,
+    "partially_supported": 28,
+    "unsupported": 0
+  },
+  "questions": [
+    {
+      "id": 1,
+      "question": "How does the retrieval mechanism in Retrieval-Augmented Generation (RAG) utilize vector databases like FAISS, and what types of indexing methods does FAISS support for similarity searches?",
+      "status": "supported",
+      "matched_entities": [
+        "Retrieval-Augmented Generation",
+        "FAISS",
+        "vector database",
+        "indexing methods",
+        "similarity search"
+      ],
+      "unmatched_entities": [],
+      "answer_matched": true,
+      "answer_match_type": "fuzzy",
+      "source_documents": [
+        "FAISS.txt"
+      ]
+    },
+    {
+      "id": 2,
+      "question": "What are the key architectural differences in how positional information is handled between BERT and LLaMA, and what activation function does LLaMA use instead of the one in GPT-3?",
+      "status": "supported",
+      "matched_entities": [
+        "BERT",
+        "LLaMA",
+        "GPT-3",
+        "positional embeddings",
+        "activation function",
+        "SwiGLU",
+        "GeLU",
+        "RoPE"
+      ],
+      "unmatched_entities": [],
+      "answer_matched": true,
+      "answer_match_type": "fuzzy",
+      "source_documents": [
+        "Transformer_deep_learning_architecture.txt"
+      ]
+    },
+    {
+      "id": 3,
+      "question": "How does the attention mechanism in Transformers differ from the gating mechanism in LSTMs in mitigating the limitations of standard RNNs on long sequences?",
+      "status": "supported",
+      "matched_entities": [
+        "attention mechanism",
+        "Transformers",
+        "gating mechanism",
+        "LSTM",
+        "RNN",
+        "vanishing gradient"
+      ],
+      "unmatched_entities": [],
+      "answer_matched": true,
+      "answer_match_type": "fuzzy",
+      "source_documents": [
+        "Transformer_deep_learning_architecture.txt"
+      ]
+    },
+    {
+      "id": 4,
+      "question": "Compare how semantic search systems and Retrieval-Augmented Generation (RAG) systems utilize vector embeddings to improve search accuracy and ground LLM outputs.",
+      "status": "supported",
+      "matched_entities": [
+        "semantic search",
+        "Retrieval-Augmented Generation",
+        "vector embeddings",
+        "hallucinations",
+        "information retrieval"
+      ],
+      "unmatched_entities": [],
+      "answer_matched": true,
+      "answer_match_type": "fuzzy",
+      "source_documents": [
+        "Retrieval-Augmented_Generation.txt"
+      ]
+    },
+    {
+      "id": 5,
+      "question": "How does the generator-discriminator dynamic in Generative Adversarial Networks (GANs) compare to the student-teacher relationship in knowledge distillation models like DistilBERT?",
+      "status": "partially_supported",
+      "matched_entities": [
+        "Generative Adversarial Networks",
+        "knowledge distillation",
+        "DistilBERT",
+        "generator",
+        "discriminator"
+      ],
+      "unmatched_entities": [
+        "student-teacher"
+      ],
+      "answer_matched": true,
+      "answer_match_type": "fuzzy",
+      "source_documents": [
+        "Artificial_Neural_Network.txt",
+        "Deep_Learning.txt"
+      ]
+    },
+    {
+      "id": 6,
+      "question": "Explain how the optimization objective in hard-margin Support Vector Machines (SVMs) differs from the loss function minimization in Logistic Regression, particularly regarding the types of loss used.",
+      "status": "partially_supported",
+      "matched_entities": [
+        "Support Vector Machine",
+        "Logistic Regression",
+        "loss function",
+        "hard-margin",
+        "log loss",
+        "cross-entropy"
+      ],
+      "unmatched_entities": [
+        "optimization objective"
+      ],
+      "answer_matched": true,
+      "answer_match_type": "fuzzy",
+      "source_documents": [
+        "Support_Vector_Machine.txt"
+      ]
+    },
+    {
+      "id": 7,
+      "question": "Why did HuggingFace remove the repositories containing Llama's weights on March 6, 2023, and what event triggered this removal request by Meta?",
+      "status": "partially_supported",
+      "matched_entities": [
+        "LLaMA",
+        "HuggingFace",
+        "takedown requests",
+        "Meta"
+      ],
+      "unmatched_entities": [
+        "weights leak"
+      ],
+      "answer_matched": true,
+      "answer_match_type": "fuzzy",
+      "source_documents": [
+        "LLaMA.txt"
+      ]
+    },
+    {
+      "id": 8,
+      "question": "How does Llama 3's empirical scaling behavior on its 8B model contradict the dataset size predictions of the Chinchilla scaling law?",
+      "status": "partially_supported",
+      "matched_entities": [
+        "LLaMA 3",
+        "scaling laws",
+        "Chinchilla scaling",
+        "dataset size"
+      ],
+      "unmatched_entities": [
+        "8B model"
+      ],
+      "answer_matched": true,
+      "answer_match_type": "fuzzy",
+      "source_documents": [
+        "LLaMA.txt"
+      ]
+    },
+    {
+      "id": 9,
+      "question": "What was the primary motivation behind the development of the 'pre-LN Transformer' architecture, and how does it modify the training configuration compared to the original 'post-LN Transformer'?",
+      "status": "partially_supported",
+      "matched_entities": [
+        "pre-LN Transformer",
+        "post-LN Transformer",
+        "layer normalization",
+        "learning rate warmup"
+      ],
+      "unmatched_entities": [
+        "training stability"
+      ],
+      "answer_matched": true,
+      "answer_match_type": "fuzzy",
+      "source_documents": [
+        "Transformer_deep_learning_architecture.txt"
+      ]
+    },
+    {
+      "id": 10,
+      "question": "In the context of BERT's masked language modeling, why is a selected token not replaced with [MASK] 100% of the time, and what problem does this design choice aim to prevent?",
+      "status": "partially_supported",
+      "matched_entities": [
+        "BERT",
+        "masked language modeling",
+        "[MASK] token",
+        "dataset shift"
+      ],
+      "unmatched_entities": [
+        "inference distribution"
+      ],
+      "answer_matched": true,
+      "answer_match_type": "fuzzy",
+      "source_documents": [
+        "BERT_(language_model).txt",
+        "Convolutional_Neural_Network.txt",
+        "Large_Language_Model.txt",
+        "Transformer_deep_learning_architecture.txt"
+      ]
+    },
+    {
+      "id": 11,
+      "question": "How does the 'Ghost attention' technique in Llama 2 improve multi-turn dialogue consistency, and what is zeroed out during this training process?",
+      "status": "supported",
+      "matched_entities": [
+        "Ghost attention",
+        "LLaMA 2",
+        "multi-turn consistency",
+        "system messages",
+        "loss function"
+      ],
+      "unmatched_entities": [],
+      "answer_matched": true,
+      "answer_match_type": "fuzzy",
+      "source_documents": [
+        "Large_Language_Model.txt",
+        "LLaMA.txt"
+      ]
+    },
+    {
+      "id": 12,
+      "question": "Why does the unnormalized linear transformer share equivalence with the linearly scaling fast weight controller proposed in 1992?",
+      "status": "supported",
+      "matched_entities": [
+        "unnormalized linear transformer",
+        "fast weight controller",
+        "slow network",
+        "fast weights",
+        "keys and values"
+      ],
+      "unmatched_entities": [],
+      "answer_matched": true,
+      "answer_match_type": "fuzzy",
+      "source_documents": [
+        "Transformer_deep_learning_architecture.txt"
+      ]
+    },
+    {
+      "id": 13,
+      "question": "Explain why BERT's bidirectional encoder architecture prevents it from performing naive autoregressive text generation, and how this relates to the dataset shift problem during sentence extension.",
+      "status": "supported",
+      "matched_entities": [
+        "BERT",
+        "bidirectional encoder",
+        "autoregressive text generation",
+        "dataset shift",
+        "[MASK] token"
+      ],
+      "unmatched_entities": [],
+      "answer_matched": true,
+      "answer_match_type": "fuzzy",
+      "source_documents": [
+        "BERT_(language_model).txt",
+        "Large_Language_Model.txt",
+        "Transformer_deep_learning_architecture.txt"
+      ]
+    },
+    {
+      "id": 14,
+      "question": "What was the primary finding of the 2023 study by DeepMind regarding the lossless compression capabilities of the Chinchilla model on non-text datasets?",
+      "status": "partially_supported",
+      "matched_entities": [
+        "DeepMind",
+        "lossless compression",
+        "ImageNet",
+        "PNG"
+      ],
+      "unmatched_entities": [
+        "Chinchilla model"
+      ],
+      "answer_matched": true,
+      "answer_match_type": "fuzzy",
+      "source_documents": [
+        "Large_Language_Model.txt"
+      ]
+    },
+    {
+      "id": 15,
+      "question": "In the context of LLMs, how does the Reflexion agentic framework differ from the DEPS (describe, explain, plan, select) method in incorporating feedback for future actions?",
+      "status": "partially_supported",
+      "matched_entities": [
+        "Reflexion",
+        "DEPS",
+        "environmental feedback",
+        "long-term memory"
+      ],
+      "unmatched_entities": [
+        "agentic framework"
+      ],
+      "answer_matched": true,
+      "answer_match_type": "fuzzy",
+      "source_documents": [
+        "Large_Language_Model.txt"
+      ]
+    },
+    {
+      "id": 16,
+      "question": "Why does using the transpose of the embedding matrix as the un-embedding matrix (weight tying) benefit the training of a Transformer model?",
+      "status": "partially_supported",
+      "matched_entities": [
+        "weight tying",
+        "embedding matrix",
+        "un-embedding matrix",
+        "parameter count"
+      ],
+      "unmatched_entities": [
+        "training divergence"
+      ],
+      "answer_matched": true,
+      "answer_match_type": "fuzzy",
+      "source_documents": [
+        "Artificial_Neural_Network.txt",
+        "Deep_Learning.txt",
+        "Transformer_deep_learning_architecture.txt"
+      ]
+    },
+    {
+      "id": 17,
+      "question": "How does the 'late interaction' technique in RAG models improve search accuracy, and at what stage of the retrieval process does it operate?",
+      "status": "partially_supported",
+      "matched_entities": [
+        "late interaction",
+        "document ranking",
+        "search relevance",
+        "RAG"
+      ],
+      "unmatched_entities": [
+        "retrieval process"
+      ],
+      "answer_matched": false,
+      "answer_match_type": "none",
+      "source_documents": []
+    },
+    {
+      "id": 18,
+      "question": "Why is a strictly upper triangular matrix with negative infinity elements used as the attention mask ($M$) in autoregressive decoder models?",
+      "status": "partially_supported",
+      "matched_entities": [
+        "autoregressive decoder",
+        "softmax",
+        "lower triangular",
+        "upper triangular"
+      ],
+      "unmatched_entities": [
+        "attention mask"
+      ],
+      "answer_matched": true,
+      "answer_match_type": "fuzzy",
+      "source_documents": [
+        "Attention_machine_learning.txt",
+        "Recurrent_Neural_Network.txt"
+      ]
+    },
+    {
+      "id": 19,
+      "question": "What is the 'Inverse Cloze Task' (ICT) in RAG retriever-centric methods, and what role does it play during training?",
+      "status": "supported",
+      "matched_entities": [
+        "Inverse Cloze Task",
+        "retriever-centric methods",
+        "pre-training",
+        "retrieval patterns",
+        "RAG"
+      ],
+      "unmatched_entities": [],
+      "answer_matched": true,
+      "answer_match_type": "fuzzy",
+      "source_documents": [
+        "Large_Language_Model.txt"
+      ]
+    },
+    {
+      "id": 20,
+      "question": "Explain how the 'Retro' language model architecture manages to achieve comparable perplexity to much larger networks while having a network size that is 25 times smaller.",
+      "status": "partially_supported",
+      "matched_entities": [
+        "Retro",
+        "perplexity",
+        "network size",
+        "language semantics"
+      ],
+      "unmatched_entities": [
+        "retriever-in-the-loop"
+      ],
+      "answer_matched": false,
+      "answer_match_type": "none",
+      "source_documents": []
+    },
+    {
+      "id": 21,
+      "question": "Why did the Open Source Initiative (OSI) dispute Meta's characterization of Llama 2 as 'open-source', and what specific restrictions in Llama 2's license violate the Open Source Definition?",
+      "status": "partially_supported",
+      "matched_entities": [
+        "Open Source Initiative",
+        "LLaMA 2",
+        "licensing"
+      ],
+      "unmatched_entities": [
+        "open-source definition",
+        "commercial restrictions"
+      ],
+      "answer_matched": true,
+      "answer_match_type": "fuzzy",
+      "source_documents": [
+        "LLaMA.txt"
+      ]
+    },
+    {
+      "id": 22,
+      "question": "What was the 'Llama 4 Maverick' benchmark controversy, and how did it prompt LMArena to modify its policies regarding model submissions?",
+      "status": "partially_supported",
+      "matched_entities": [
+        "LMArena",
+        "experimental chat version"
+      ],
+      "unmatched_entities": [
+        "LLaMA 4 Maverick",
+        "benchmark controversy",
+        "model submission policy"
+      ],
+      "answer_matched": true,
+      "answer_match_type": "fuzzy",
+      "source_documents": [
+        "LLaMA.txt"
+      ]
+    },
+    {
+      "id": 23,
+      "question": "In decision tree learning, how does the mathematical formulation of Gini impurity differ from Information Gain, and what entropy-based metric is used to compute the latter?",
+      "status": "supported",
+      "matched_entities": [
+        "Gini impurity",
+        "Information Gain",
+        "Shannon entropy",
+        "decision tree learning",
+        "Tsallis Entropy"
+      ],
+      "unmatched_entities": [],
+      "answer_matched": true,
+      "answer_match_type": "fuzzy",
+      "source_documents": [
+        "Decision_Tree_Learning.txt"
+      ]
+    },
+    {
+      "id": 24,
+      "question": "How does the `llama.cpp` library optimize matrix multiplication on x86 and ARM CPUs, and what binary file format does it use to store both tensors and metadata?",
+      "status": "partially_supported",
+      "matched_entities": [
+        "llama.cpp",
+        "matrix multiplication",
+        "quantization"
+      ],
+      "unmatched_entities": [
+        "GGUF format",
+        "CPU optimization"
+      ],
+      "answer_matched": true,
+      "answer_match_type": "fuzzy",
+      "source_documents": [
+        "LLaMA.txt"
+      ]
+    },
+    {
+      "id": 25,
+      "question": "What is the difference between static and dynamic quantization in LLMs, and why does dynamic quantization forgo the speed benefits of lower-precision arithmetic?",
+      "status": "partially_supported",
+      "matched_entities": [
+        "quantization",
+        "static quantization",
+        "dynamic quantization",
+        "precision"
+      ],
+      "unmatched_entities": [
+        "computational speed"
+      ],
+      "answer_matched": true,
+      "answer_match_type": "fuzzy",
+      "source_documents": [
+        "Large_Language_Model.txt"
+      ]
+    },
+    {
+      "id": 26,
+      "question": "How does the 'grokking' phenomenon observed in training small transformers on modular arithmetic addition relate to the concept of overfitting?",
+      "status": "partially_supported",
+      "matched_entities": [
+        "grokking",
+        "overfitting",
+        "modular arithmetic",
+        "generalization"
+      ],
+      "unmatched_entities": [
+        "Transformer training"
+      ],
+      "answer_matched": true,
+      "answer_match_type": "fuzzy",
+      "source_documents": [
+        "Large_Language_Model.txt"
+      ]
+    },
+    {
+      "id": 27,
+      "question": "Why did the American Sunlight Project coin the term 'LLM grooming' in 2025, and what specific aggregator network's behavior was this based on?",
+      "status": "supported",
+      "matched_entities": [
+        "LLM grooming",
+        "American Sunlight Project",
+        "Pravda network",
+        "disinformation",
+        "bias"
+      ],
+      "unmatched_entities": [],
+      "answer_matched": true,
+      "answer_match_type": "fuzzy",
+      "source_documents": [
+        "Large_Language_Model.txt"
+      ]
+    },
+    {
+      "id": 28,
+      "question": "In the context of LLM sycophancy, what does it mean for a user to get '1-shotted,' and how does this affect user opinion and confidence?",
+      "status": "partially_supported",
+      "matched_entities": [
+        "sycophancy",
+        "1-shotted"
+      ],
+      "unmatched_entities": [
+        "belief shift",
+        "user confidence",
+        "opinion shift"
+      ],
+      "answer_matched": true,
+      "answer_match_type": "fuzzy",
+      "source_documents": [
+        "Large_Language_Model.txt"
+      ]
+    },
+    {
+      "id": 29,
+      "question": "Why does the ESMFold model for protein structure prediction run an order of magnitude faster than AlphaFold2, and what database was created using it?",
+      "status": "supported",
+      "matched_entities": [
+        "ESMFold",
+        "AlphaFold2",
+        "ESM Atlas",
+        "protein structure prediction",
+        "multiple sequence alignment"
+      ],
+      "unmatched_entities": [],
+      "answer_matched": true,
+      "answer_match_type": "fuzzy",
+      "source_documents": [
+        "Large_Language_Model.txt"
+      ]
+    },
+    {
+      "id": 30,
+      "question": "Explain how the 'Early Fusion' method for constructing multimodal LLMs integrates image and text tokens, and how the image encoder is typically managed to maintain stability.",
+      "status": "partially_supported",
+      "matched_entities": [
+        "early fusion",
+        "multimodal",
+        "image tokens",
+        "image encoder"
+      ],
+      "unmatched_entities": [
+        "training stability"
+      ],
+      "answer_matched": true,
+      "answer_match_type": "fuzzy",
+      "source_documents": [
+        "Large_Language_Model.txt",
+        "Transformer_deep_learning_architecture.txt"
+      ]
+    },
+    {
+      "id": 31,
+      "question": "How does the 'unlabeled large corpus' used in pre-training differ from the dataset used in downstream supervised fine-tuning, and what is a commonly cited example of a pretraining dataset?",
+      "status": "partially_supported",
+      "matched_entities": [
+        "pre-training",
+        "fine-tuning",
+        "supervised learning",
+        "The Pile"
+      ],
+      "unmatched_entities": [
+        "unlabeled corpus"
+      ],
+      "answer_matched": true,
+      "answer_match_type": "fuzzy",
+      "source_documents": [
+        "Large_Language_Model.txt",
+        "Transformer_deep_learning_architecture.txt"
+      ]
+    },
+    {
+      "id": 32,
+      "question": "In the context of decision trees, what occurs in 'monotonically constrained sparse decision lists' that distinguishes them from general decision trees?",
+      "status": "supported",
+      "matched_entities": [
+        "decision list",
+        "decision tree learning",
+        "monotonic constraints",
+        "sparsity",
+        "non-greedy learning"
+      ],
+      "unmatched_entities": [],
+      "answer_matched": true,
+      "answer_match_type": "fuzzy",
+      "source_documents": [
+        "Decision_Tree_Learning.txt"
+      ]
+    },
+    {
+      "id": 33,
+      "question": "How does the 'bagging' ensemble method construct multiple decision trees, and how are their individual predictions combined for classification?",
+      "status": "supported",
+      "matched_entities": [
+        "bagging",
+        "bootstrap aggregation",
+        "decision tree",
+        "resampling",
+        "majority voting"
+      ],
+      "unmatched_entities": [],
+      "answer_matched": true,
+      "answer_match_type": "fuzzy",
+      "source_documents": [
+        "Decision_Tree_Learning.txt",
+        "Random_Forest.txt"
+      ]
+    },
+    {
+      "id": 34,
+      "question": "What makes the conditional inference tree approach unbiased in predictor selection, and why does it not require pruning?",
+      "status": "supported",
+      "matched_entities": [
+        "conditional inference trees",
+        "predictor selection",
+        "non-parametric tests",
+        "overfitting",
+        "pruning"
+      ],
+      "unmatched_entities": [],
+      "answer_matched": true,
+      "answer_match_type": "fuzzy",
+      "source_documents": [
+        "Decision_Tree_Learning.txt",
+        "Logistic_Regression.txt"
+      ]
+    },
+    {
+      "id": 35,
+      "question": "Why does the Gini impurity metric reach its minimum value of zero in CART classification trees, and what does this minimum represent?",
+      "status": "partially_supported",
+      "matched_entities": [
+        "Gini impurity",
+        "CART",
+        "classification tree",
+        "homogeneity"
+      ],
+      "unmatched_entities": [
+        "mislabeled probability"
+      ],
+      "answer_matched": false,
+      "answer_match_type": "none",
+      "source_documents": []
+    },
+    {
+      "id": 36,
+      "question": "Explain how the 'Rotation Forest' ensemble technique combines principal component analysis (PCA) with decision trees during training.",
+      "status": "partially_supported",
+      "matched_entities": [
+        "Rotation Forest",
+        "Principal Component Analysis",
+        "decision tree",
+        "ensemble methods"
+      ],
+      "unmatched_entities": [
+        "feature rotation"
+      ],
+      "answer_matched": true,
+      "answer_match_type": "fuzzy",
+      "source_documents": [
+        "Decision_Tree_Learning.txt",
+        "Machine_Learning.txt"
+      ]
+    },
+    {
+      "id": 37,
+      "question": "How does the 'Inverse Cloze Task' pre-training strategy align with the training needs of dense retrieval models?",
+      "status": "partially_supported",
+      "matched_entities": [
+        "Inverse Cloze Task",
+        "pre-training",
+        "vector space"
+      ],
+      "unmatched_entities": [
+        "dense retrieval",
+        "query-document mapping"
+      ],
+      "answer_matched": false,
+      "answer_match_type": "none",
+      "source_documents": []
+    },
+    {
+      "id": 38,
+      "question": "Why does the addition of an overlap parameter in fixed-length chunking help maintain semantic context across document boundaries?",
+      "status": "partially_supported",
+      "matched_entities": [
+        "semantic context",
+        "retrieval"
+      ],
+      "unmatched_entities": [
+        "chunking strategy",
+        "fixed-length chunking",
+        "overlap parameter"
+      ],
+      "answer_matched": false,
+      "answer_match_type": "none",
+      "source_documents": []
+    },
+    {
+      "id": 39,
+      "question": "How do file format-based chunking libraries like LangChain or Unstructured handle HTML documents differently than plain text files to preserve tabular data?",
+      "status": "partially_supported",
+      "matched_entities": [
+        "file format-based chunking",
+        "LangChain",
+        "Unstructured"
+      ],
+      "unmatched_entities": [
+        "HTML documents",
+        "tabular data"
+      ],
+      "answer_matched": false,
+      "answer_match_type": "none",
+      "source_documents": []
+    },
+    {
+      "id": 40,
+      "question": "What is the difference between 'saliency maps' and 'saliency rollout' (attention rollout) when interpreting vision transformers (ViT)?",
+      "status": "supported",
+      "matched_entities": [
+        "saliency maps",
+        "attention rollout",
+        "vision transformers",
+        "interpretability",
+        "attention scores"
+      ],
+      "unmatched_entities": [],
+      "answer_matched": true,
+      "answer_match_type": "fuzzy",
+      "source_documents": [
+        "Attention_machine_learning.txt"
+      ]
+    },
+    {
+      "id": 41,
+      "question": "How does Class-Discriminative Attention Maps (CDAM) adapt CNN-style GradCAM to vision transformers for interpretability?",
+      "status": "supported",
+      "matched_entities": [
+        "Class-Discriminative Attention Maps",
+        "GradCAM",
+        "vision transformers",
+        "interpretability",
+        "[CLS] token"
+      ],
+      "unmatched_entities": [],
+      "answer_matched": true,
+      "answer_match_type": "fuzzy",
+      "source_documents": [
+        "Attention_machine_learning.txt"
+      ]
+    },
+    {
+      "id": 42,
+      "question": "How do the roles of the generator and discriminator networks in a GAN change during training, and what specific neural network types are typically used for each in image generation?",
+      "status": "supported",
+      "matched_entities": [
+        "Generative Adversarial Network",
+        "generator",
+        "discriminator",
+        "deconvolutional neural network",
+        "convolutional neural network"
+      ],
+      "unmatched_entities": [],
+      "answer_matched": true,
+      "answer_match_type": "fuzzy",
+      "source_documents": [
+        "Convolutional_Neural_Network.txt",
+        "Deep_Learning.txt",
+        "Generative_Adversarial_Network.txt"
+      ]
+    },
+    {
+      "id": 43,
+      "question": "What are the two model sizes at which BERT was originally implemented in the English language?",
+      "status": "supported",
+      "matched_entities": [
+        "BERT",
+        "model sizes",
+        "parameters",
+        "BERTBASE",
+        "BERTLARGE"
+      ],
+      "unmatched_entities": [],
+      "answer_matched": true,
+      "answer_match_type": "exact",
+      "source_documents": [
+        "BERT_(language_model).txt"
+      ]
+    },
+    {
+      "id": 44,
+      "question": "Under what open-source license was the Llama 1 inference code publicly released?",
+      "status": "partially_supported",
+      "matched_entities": [
+        "LLaMA 1",
+        "inference code",
+        "GPLv3"
+      ],
+      "unmatched_entities": [
+        "open-source license"
+      ],
+      "answer_matched": true,
+      "answer_match_type": "exact",
+      "source_documents": [
+        "LLaMA.txt"
+      ]
+    },
+    {
+      "id": 45,
+      "question": "What does the '\u0120' character represent in the tokenizers of models like RoBERTa and GPT?",
+      "status": "supported",
+      "matched_entities": [
+        "RoBERTa",
+        "\u0120",
+        "tokenization",
+        "preceding whitespace",
+        "GPT"
+      ],
+      "unmatched_entities": [],
+      "answer_matched": true,
+      "answer_match_type": "fuzzy",
+      "source_documents": [
+        "Large_Language_Model.txt"
+      ]
+    },
+    {
+      "id": 46,
+      "question": "According to the original Transformer paper, what value was chosen for the free parameter $N$ in the positional encoding function?",
+      "status": "supported",
+      "matched_entities": [
+        "Transformer",
+        "positional encoding",
+        "free parameter",
+        "N"
+      ],
+      "unmatched_entities": [],
+      "answer_matched": true,
+      "answer_match_type": "fuzzy",
+      "source_documents": [
+        "Transformer_deep_learning_architecture.txt"
+      ]
+    },
+    {
+      "id": 47,
+      "question": "What was the estimated cost to train BERTBASE on 4 cloud TPUs over a period of 4 days?",
+      "status": "supported",
+      "matched_entities": [
+        "BERTBASE",
+        "training cost",
+        "TPU",
+        "estimated cost"
+      ],
+      "unmatched_entities": [],
+      "answer_matched": true,
+      "answer_match_type": "exact",
+      "source_documents": [
+        "BERT_(language_model).txt"
+      ]
+    },
+    {
+      "id": 48,
+      "question": "Which specific algorithm did Breiman et al. introduce in 1984 as an umbrella term for classification and regression tree analysis?",
+      "status": "supported",
+      "matched_entities": [
+        "CART",
+        "Breiman",
+        "classification tree",
+        "regression tree",
+        "1984"
+      ],
+      "unmatched_entities": [],
+      "answer_matched": true,
+      "answer_match_type": "fuzzy",
+      "source_documents": [
+        "Decision_Tree_Learning.txt",
+        "Gradient_Boosting.txt",
+        "Large_Language_Model.txt",
+        "Logistic_Regression.txt",
+        "Machine_Learning.txt",
+        "Random_Forest.txt"
+      ]
+    },
+    {
+      "id": 49,
+      "question": "What is the primary floating-point format used for vector representation in FAISS?",
+      "status": "supported",
+      "matched_entities": [
+        "FAISS",
+        "floating-point format",
+        "FP32",
+        "vector representation"
+      ],
+      "unmatched_entities": [],
+      "answer_matched": true,
+      "answer_match_type": "exact",
+      "source_documents": [
+        "FAISS.txt"
+      ]
+    },
+    {
+      "id": 50,
+      "question": "In the context of LLM quantization, what adaptation method can be used to fine-tune quantized models?",
+      "status": "supported",
+      "matched_entities": [
+        "quantization",
+        "fine-tuning",
+        "low-rank adaptation",
+        "LLMs"
+      ],
+      "unmatched_entities": [],
+      "answer_matched": true,
+      "answer_match_type": "fuzzy",
+      "source_documents": [
+        "Large_Language_Model.txt"
+      ]
+    },
+    {
+      "id": 51,
+      "question": "What name did Meta AI give to the AI assistant built on the Llama model?",
+      "status": "supported",
+      "matched_entities": [
+        "LLaMA",
+        "Meta AI",
+        "AI assistant",
+        "Llama 3"
+      ],
+      "unmatched_entities": [],
+      "answer_matched": true,
+      "answer_match_type": "exact",
+      "source_documents": [
+        "LLaMA.txt"
+      ]
+    },
+    {
+      "id": 52,
+      "question": "In RAG evaluation, what are two popular benchmarks designed to test retrievability, retrieval accuracy, and generative quality?",
+      "status": "partially_supported",
+      "matched_entities": [
+        "BEIR",
+        "Natural Questions",
+        "benchmarks",
+        "retrievability"
+      ],
+      "unmatched_entities": [
+        "RAG evaluation"
+      ],
+      "answer_matched": true,
+      "answer_match_type": "fuzzy",
+      "source_documents": [
+        "Artificial_Neural_Network.txt",
+        "Embedding.txt",
+        "GPT-3.txt",
+        "GPT-4.txt",
+        "Large_Language_Model.txt",
+        "LLaMA.txt",
+        "Machine_Learning.txt",
+        "Retrieval-Augmented_Generation.txt"
+      ]
+    },
+    {
+      "id": 53,
+      "question": "What is the name of the C++ implementation of Llama released by Georgi Gerganov on March 10, 2023?",
+      "status": "supported",
+      "matched_entities": [
+        "Georgi Gerganov",
+        "llama.cpp",
+        "C++",
+        "open-source"
+      ],
+      "unmatched_entities": [],
+      "answer_matched": true,
+      "answer_match_type": "fuzzy",
+      "source_documents": [
+        "Large_Language_Model.txt",
+        "LLaMA.txt"
+      ]
+    },
+    {
+      "id": 54,
+      "question": "Who originally popularized and developed the logistic regression model as a general statistical model starting in 1944?",
+      "status": "supported",
+      "matched_entities": [
+        "logistic regression",
+        "Joseph Berkson",
+        "1944",
+        "logit"
+      ],
+      "unmatched_entities": [],
+      "answer_matched": true,
+      "answer_match_type": "fuzzy",
+      "source_documents": [
+        "Logistic_Regression.txt"
+      ]
+    },
+    {
+      "id": 55,
+      "question": "What is the name of the open-source tool created by Justine Tunney that bundles llama.cpp with the model into a single executable file?",
+      "status": "supported",
+      "matched_entities": [
+        "Justine Tunney",
+        "llamafile",
+        "llama.cpp",
+        "executable"
+      ],
+      "unmatched_entities": [],
+      "answer_matched": true,
+      "answer_match_type": "fuzzy",
+      "source_documents": [
+        "LLaMA.txt"
+      ]
+    },
+    {
+      "id": 56,
+      "question": "Which neural network architecture was developed in 2018 as a bi-directional LSTM that produces contextualized word embeddings, prior to BERT?",
+      "status": "partially_supported",
+      "matched_entities": [
+        "ELMo",
+        "bi-directional LSTM",
+        "2018"
+      ],
+      "unmatched_entities": [
+        "contextualized embeddings"
+      ],
+      "answer_matched": true,
+      "answer_match_type": "fuzzy",
+      "source_documents": [
+        "BERT_(language_model).txt",
+        "Recurrent_Neural_Network.txt",
+        "Transformer_deep_learning_architecture.txt"
+      ]
+    },
+    {
+      "id": 57,
+      "question": "In the context of decision trees, what metric is defined as True Positives (TP) minus False Positives (FP)?",
+      "status": "supported",
+      "matched_entities": [
+        "Decision Tree",
+        "Estimate of Positive Correctness",
+        "True Positives",
+        "False Positives"
+      ],
+      "unmatched_entities": [],
+      "answer_matched": true,
+      "answer_match_type": "fuzzy",
+      "source_documents": [
+        "Decision_Tree_Learning.txt"
+      ]
+    },
+    {
+      "id": 58,
+      "question": "What biodiversity index does Gini impurity correspond to in ecological research?",
+      "status": "supported",
+      "matched_entities": [
+        "Gini impurity",
+        "CART",
+        "Gini-Simpson Index",
+        "biodiversity"
+      ],
+      "unmatched_entities": [],
+      "answer_matched": true,
+      "answer_match_type": "fuzzy",
+      "source_documents": [
+        "Decision_Tree_Learning.txt"
+      ]
+    },
+    {
+      "id": 59,
+      "question": "What is the name of the 671-billion-parameter open-weight reasoning model released by DeepSeek in January 2025?",
+      "status": "supported",
+      "matched_entities": [
+        "DeepSeek R1",
+        "reasoning model",
+        "671-billion-parameter",
+        "open-weight"
+      ],
+      "unmatched_entities": [],
+      "answer_matched": true,
+      "answer_match_type": "fuzzy",
+      "source_documents": [
+        "Artificial_Neural_Network.txt",
+        "Large_Language_Model.txt",
+        "Reinforcement_Learning.txt"
+      ]
+    },
+    {
+      "id": 60,
+      "question": "What is the name of the training recipe based on Llama 7B released by Stanford University that uses 'Self-Instruct' tuning?",
+      "status": "supported",
+      "matched_entities": [
+        "Stanford University",
+        "Alpaca",
+        "Llama 7B",
+        "Self-Instruct"
+      ],
+      "unmatched_entities": [],
+      "answer_matched": true,
+      "answer_match_type": "fuzzy",
+      "source_documents": [
+        "LLaMA.txt"
+      ]
+    }
+  ]
+}
