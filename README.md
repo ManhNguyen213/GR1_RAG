@@ -69,15 +69,3 @@ Hệ thống sử dụng file orchestrator `run.py` để điều phối toàn b
 
 ---
 
-### 🧪 Chạy kiểm thử độc lập (Verification Tests)
-
-Để kiểm tra nhanh tính đúng đắn của code và các component mà không cần chạy toàn bộ pipeline:
-* **Kiểm thử LightRAG & NaiveRAG**:
-  ```bash
-  python verify_light_rag.py
-  ```
-* **Kiểm thử GraphRAG**:
-  ```bash
-  python verify_graph_rag.py
-  ```
-
